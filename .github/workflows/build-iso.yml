@@ -147,7 +147,7 @@ jobs:
 
       - name: Build the ISO
         id: build
-        uses: ublue-os/titanoboa@5c457c3d0518bd17e754be0fd98a60d29d26abb4 # main as of 2026-05-19, the commit Bazzite pins
+        uses: ublue-os/titanoboa@cb43b4bd9a015fa70dd12a92668fb8d928128416 # main as of 2026-05-19, the commit Bazzite pins
         with:
           image-ref: localhost/payload:latest
           iso-dest: ${{ env.ISO_NAME }}
